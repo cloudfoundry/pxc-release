@@ -3,11 +3,11 @@ module github.com/cloudfoundry-incubator/galera-healthcheck
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/DATA-DOG/go-sqlmock v1.5.2
 	github.com/erikstmartin/go-testdb v0.0.0-20160219214506-8d10e4a1bae5
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.14.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0

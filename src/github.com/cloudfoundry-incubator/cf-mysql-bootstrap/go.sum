@@ -1,5 +1,5 @@
-code.cloudfoundry.org/lager/v3 v3.96.0 h1:DdtF0GmQGtQFo3MsQ4TVKzXek3lxExLIx6RLJVEhvDQ=
-code.cloudfoundry.org/lager/v3 v3.96.0/go.mod h1:9EbkTFyH//ebfoq9naFQ3mAWoICgsQMjpgMwjxVV3ik=
+code.cloudfoundry.org/lager/v3 v3.97.0 h1:rbENHk56U4MpTkWJ7bmm0il9iu7ugLYItCP0aa+nKvg=
+code.cloudfoundry.org/lager/v3 v3.97.0/go.mod h1:jBRgS/HFbvVbw6LE/0ERvaTK2h2zss/M/nT0Qut0Q2o=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=

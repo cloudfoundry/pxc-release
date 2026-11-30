@@ -3,9 +3,9 @@ module e2e-tests
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/dustin/go-humanize v1.1.0
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/google/uuid v1.6.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
