@@ -42,10 +42,10 @@ percona-xtrabackup-8.0.35-36.tar.gz:
   size: 447823107
   object_id: 3a0293d7-787a-4cf4-60c5-83cf1c9a6744
   sha: sha256:a73a5e3e055075524968b116f9c2ca7c49eedcae88f7c5ef8227ba84ea3364b6
-percona-xtrabackup-8.4.0-6.tar.gz:
-  size: 432884869
-  object_id: 806fe095-89f3-49e8-6ee0-d226ebc6b0a1
-  sha: sha256:e0e886b78d18b34122bd15b2d80f52fc5df2422260edaa3074820902beecd351
+percona-xtrabackup-8.4.0-8.tar.gz:
+  size: 432833097
+  object_id: 52eae361-e577-4049-4cd6-34ef76c69362
+  sha: sha256:7a121e8c3f54b2c94d61f98f00bb5e09980c1dc56602d58dfa5eeeb7cabd08ca
 pkg-config_0.29.2.orig.tar.gz:
   size: 2016830
   object_id: ca3d829d-016e-4acd-6509-9d1766884b9d
