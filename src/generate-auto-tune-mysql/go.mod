@@ -4,8 +4,8 @@ go 1.26.12
 
 require (
 	github.com/cloudfoundry/gosigar v1.3.134
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 )
 
 require (
