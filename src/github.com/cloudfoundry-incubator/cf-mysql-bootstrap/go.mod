@@ -3,10 +3,10 @@ module github.com/cloudfoundry-incubator/cf-mysql-bootstrap
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.99.0
+	code.cloudfoundry.org/lager/v3 v3.100.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.14.0
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	gopkg.in/validator.v2 v2.0.1
 	gopkg.in/yaml.v3 v3.0.1
 )

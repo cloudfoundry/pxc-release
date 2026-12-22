@@ -3,8 +3,8 @@ module github.com/cloudfoundry/gra-log-purger
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 )
 
 require (

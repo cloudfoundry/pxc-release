@@ -3,13 +3,13 @@ module github.com/cloudfoundry-incubator/switchboard
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.99.0
-	code.cloudfoundry.org/tlsconfig v0.76.0
+	code.cloudfoundry.org/lager/v3 v3.100.0
+	code.cloudfoundry.org/tlsconfig v0.77.0
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/google/uuid v1.6.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.14.0
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/tedsuo/ifrit v0.0.0-20260813155221-94822c932811
 	gopkg.in/validator.v2 v2.0.1
@@ -34,9 +34,9 @@ require (
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/square/certstrap v1.4.1 // indirect
-	go.step.sm/crypto v0.96.0 // indirect
+	go.step.sm/crypto v0.96.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
